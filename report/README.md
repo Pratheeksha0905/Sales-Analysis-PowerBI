@@ -1,4 +1,4 @@
-# Project Report
+# Project Reports
 
 This folder contains the final documentation for the Sales Performance Analysis project.
 
